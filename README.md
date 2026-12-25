@@ -16,7 +16,7 @@ Three personal projects that work as a progression. Each one picks up where the 
 
 1. **[Go Build](https://go-build.vercel.app): learn AI and daily builder workflows.** Hands-on guides, practical patterns and short walkthrough videos. It takes you from first prompts to shipping reliably with an AI coding agent.
 2. **[HRDR (“Herder”)](https://go-hrdr.vercel.app): go from one agent to a parallel herd on a single repo.** Each agent gets its own git worktree, a task brief and an automated check, and its work ends in a draft PR. One board shows which agents need you, at your desk or on your phone.
-3. **[Project-OS](https://prj-os.vercel.app): run multiple projects as an autonomous Software Factory.** It builds on Go Build and HRDR with build, review and approve gates, claim leases and locks, and an append-only ledger. Run it headless from Grok Bot, Claude Code, Codex or VS Code, or watch it in the Factory Control Room UI.
+3. **[Project-OS](https://go-project-os.vercel.app): run multiple projects as an autonomous Software Factory.** It builds on Go Build and HRDR with build, review and approve gates, claim leases and locks, and an append-only ledger. Run it headless from Grok Bot, Claude Code, Codex or VS Code, or watch it in the Factory Control Room UI.
 
 Start with Go Build. Move up when one agent, then one repo, isn't enough.
 
@@ -37,7 +37,7 @@ Start with Go Build. Move up when one agent, then one repo, isn't enough.
 - [brianwalsh.vercel.app](https://brianwalsh.vercel.app)
 - [go-build.vercel.app](https://go-build.vercel.app)
 - [go-hrdr.vercel.app](https://go-hrdr.vercel.app)
-- [prj-os.vercel.app](https://prj-os.vercel.app)
+- [go-project-os.vercel.app](https://go-project-os.vercel.app)
 - [ai-gateway.liatr.io](https://ai-gateway.liatr.io/)
 - [LinkedIn](https://www.linkedin.com/in/brwalsh)
 - [Liatrio](https://liatrio.com)
