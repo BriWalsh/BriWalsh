@@ -27,6 +27,11 @@ Start with Go Build. Move up when one agent, then one repo, isn't enough.
 - Sensitive content stays out of prompts unless a gate allows it.
 - Ship a small v0.1 that fixes one problem, then iterate.
 
+## Daily tooling
+
+- **Coding & agents:** Claude Code CLI, Claude Code in Desktop, Grok Build, Grok Bot, Antigravity, and [HRDR (“Herder”)](https://go-hrdr.vercel.app).
+- **Editor, chat & terminal:** VS Code, Claude Desktop, Ghostty, and other tools as the job calls for them.
+
 ## Links
 
 - [brianwalsh.vercel.app](https://brianwalsh.vercel.app)
