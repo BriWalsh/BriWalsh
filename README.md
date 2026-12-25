@@ -12,7 +12,7 @@ I work from one idea, **Prove Then Scale**: run an experiment, deliver a thin sl
 
 ## Personal AI Tooling Stack
 
-Three tools I build on my own time. Each one picks up where the last stops being enough.
+Three personal projects that work as a progression. Each one picks up where the last stops being enough.
 
 1. **[Go Build](https://go-build.vercel.app): learn AI and daily builder workflows.** Hands-on guides, practical patterns and short walkthrough videos. It takes you from first prompts to shipping reliably with an AI coding agent.
 2. **[HRDR (“Herder”)](https://go-hrdr.vercel.app): go from one agent to a parallel herd on a single repo.** Each agent gets its own git worktree, a task brief and an automated check, and its work ends in a draft PR. One board shows which agents need you, at your desk or on your phone.
